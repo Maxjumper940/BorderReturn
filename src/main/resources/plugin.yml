@@ -1,0 +1,20 @@
+name: BorderReturn
+version: 1.1.0
+main: dev.borderreturn.BorderReturn
+api-version: '1.21'
+authors: [MaxJumper_, Casual_DAViD]
+softdepend: [AuthMe, Multiverse-Core]
+description: Sends players who are outside the world border back to spawn.
+commands:
+  borderreturn:
+    description: BorderReturn admin commands.
+    usage: /<command> check | schedule | reload
+    aliases: [breturn]
+    permission: borderreturn.admin
+permissions:
+  borderreturn.bypass:
+    description: Not sent to spawn when outside the border.
+    default: false
+  borderreturn.admin:
+    description: Use /borderreturn check and reload.
+    default: op

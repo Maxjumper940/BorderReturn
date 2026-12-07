@@ -1,0 +1,35 @@
+# BorderReturn - sends players outside the world border back to spawn.
+message: "&eYou were outside the border, so you were sent to spawn."
+# How often all online players are checked (seconds).
+check-interval-seconds: 2
+# Extra blocks inside the border that also count as "outside" (0 = exactly the border).
+margin: 0
+# Worlds to check. Use "*" for all worlds.
+worlds:
+  - world
+  - world_nether
+  - world_the_end
+# Spawn target: the world spawn of this world.
+spawn-world: world
+# Set enabled: true to use exact coordinates instead.
+spawn-override:
+  enabled: false
+  world: world
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+# How often scheduled shrinks are checked against the real clock (seconds).
+# A past-due shrink that has not run yet fires as soon as the server is up.
+schedule-check-seconds: 20
+# Each entry runs once; completed ones are recorded in data.yml.
+# Leave empty to disable. Example entry (remove the # to use it):
+scheduled-shrinks: {}
+#  shrink-1:
+#    world: world
+#    width: 5000
+#    center-x: 0
+#    center-z: 0
+#    at: '2027-01-01T12:00:00+00:00'   # ISO-8601 with timezone offset
+#    duration-seconds: 0               # 0 = instant, otherwise shrinks smoothly
